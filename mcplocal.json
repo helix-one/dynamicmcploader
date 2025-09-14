@@ -1,0 +1,10 @@
+{
+    "math": {
+        "url": "http://127.0.0.1:8000/mcp",
+        "transport": "http"
+    },
+    "mathpro": {
+        "url": "http://127.0.0.1:8002/mcp",
+        "transport": "http"
+    }
+}

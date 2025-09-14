@@ -1,0 +1,199 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f7f9;
+    height: 100%;
+    color: #333;
+}
+
+#app-container {
+    display: flex;
+    height: 100vh;
+}
+
+#server-list-container {
+    width: 250px;
+    border-right: 1px solid #e0e0e0;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+}
+
+h2 {
+    margin-top: 0;
+    color: #1a73e8;
+}
+
+#server-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.server-item {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.server-item:hover {
+    background-color: #f0f0f0;
+}
+
+.status-indicator {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin-right: 12px;
+    transition: background-color 0.3s ease;
+}
+
+.status-gray { background-color: #9e9e9e; } /* Disconnected */
+.status-yellow { background-color: #fdd835; } /* Connecting */
+.status-green { background-color: #4caf50; } /* Connected */
+.status-red { background-color: #f44336; } /* Error */
+
+#chat-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+#chat-box {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    background-color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.message {
+    padding: 10px 15px;
+    border-radius: 18px;
+    margin-bottom: 10px;
+    max-width: 80%;
+    line-height: 1.5;
+}
+
+.user-message {
+    background-color: #1a73e8;
+    color: white;
+    align-self: flex-end;
+    margin-left: auto;
+}
+
+.agent-message {
+    background-color: #eef1f5;
+    color: #333;
+    align-self: flex-start;
+}
+
+#welcome-message {
+    text-align: center;
+    color: #777;
+    padding-top: 20px;
+}
+
+#input-area {
+    display: flex;
+}
+
+#user-input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-right: 10px;
+    font-size: 16px;
+}
+
+#send-btn {
+    padding: 12px 20px;
+    border: none;
+    background-color: #1a73e8;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+#send-btn:hover {
+    background-color: #155ab6;
+}
+
+#send-btn:disabled {
+    background-color: #a0c3f0;
+    cursor: not-allowed;
+}
+
+/* Styles for agent thinking process */
+.agent-steps {
+    border-bottom: 1px solid #eee;
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+}
+
+.tool-call-box {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 6px;
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 0.9em;
+}
+
+.tool-call-header {
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #495057;
+}
+
+.tool-call-box pre {
+    background-color: #fff;
+    border: 1px solid #dee2e6;
+    padding: 8px;
+    border-radius: 4px;
+    white-space: pre-wrap;
+    word-break: break-all;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.tool-call-box pre.tool-result {
+    background-color: #eef1f5;
+}
+
+.final-answer-box {
+    padding-top: 10px;
+}
+
+.spinner {
+    display: inline-block;
+    border: 3px solid #f3f3f3; /* Light grey */
+    border-top: 3px solid #3498db; /* Blue */
+    border-radius: 50%;
+    width: 16px;
+    height: 16px;
+    animation: spin 1s linear infinite;
+    margin-left: 10px;
+}
+
+.thinking-spinner {
+    display: flex;
+    align-items: center;
+    color: #888;
+    font-style: italic;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}

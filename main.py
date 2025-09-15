@@ -12,9 +12,9 @@ from contextlib import asynccontextmanager
 
 # --- Configuration and Read-Only State ---
 
-API_KEY = "sk-bb0ea4ac7d854e5f8380bd1b90c74c1c"
-API_BASE_URL = "https://dashscope.aliyuncs.com/compatible-mode/v1"
-MODEL_NAME = "qwen-plus"
+API_KEY = "your_api_key"
+API_BASE_URL = "your_api_base_url"
+MODEL_NAME = "your_model_name"
 AGENT_INSTRUCTIONS = "You are a helpful agent. Use MCP math tools to solve problems."
 MCP_LOCAL_FILE = Path(__file__).parent / "mcplocal.json"
 
